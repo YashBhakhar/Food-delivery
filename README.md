@@ -1,6 +1,6 @@
-﻿# Food Delivery Order Management (Assessment)
+﻿# Food Delivery Order Management      
 
-This repository implements the **Order Management** feature requested in the PDF assessment.
+A full-stack food ordering app with a menu, cart, checkout and **real-time order tracking**. A kitchen/admin board updates order status live over Socket.io.
 
 ## Tech Stack
 
@@ -11,7 +11,7 @@ This repository implements the **Order Management** feature requested in the PDF
   - Backend: Vitest + Supertest
   - Frontend: Vitest + React Testing Library
 
-## Features mapped to PDF
+## Features
 
 1. Menu Display
    - Menu list includes `name`, `description`, `price`, and `image`.
@@ -111,13 +111,3 @@ npm run test
 - Backend deploy target: Render / Railway / Fly (must support websockets)
 - Set frontend `VITE_API_URL` to deployed backend URL
 - Set backend `CORS_ORIGIN` to deployed frontend URL
-
-## AI usage note (for Loom discussion)
-
-AI assistance was used for:
-
-- task decomposition and phase planning
-- boilerplate generation for routes/components/tests
-- iterative test-fix loops and validation hardening
-
-All generated code was reviewed and adapted to enforce the assessment requirements and consistent project conventions.
